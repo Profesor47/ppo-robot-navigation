@@ -1,0 +1,170 @@
+{
+  "episodes_per_level": 500,
+  "levels": {
+    "sparse": 4,
+    "medium": 8,
+    "dense": 14
+  },
+  "potential_field_params": {
+    "k_rep": 0.1,
+    "d0": 0.8,
+    "k_w": 1.0
+  },
+  "methods": {
+    "random": {
+      "sparse": {
+        "success": 0.028,
+        "collision": 0.972,
+        "timeout": 0.0,
+        "time_to_goal_s": 10.807142857142857,
+        "spl": 0.024400842982741658
+      },
+      "medium": {
+        "success": 0.0,
+        "collision": 1.0,
+        "timeout": 0.0,
+        "time_to_goal_s": null,
+        "spl": 0.0
+      },
+      "dense": {
+        "success": 0.004,
+        "collision": 0.996,
+        "timeout": 0.0,
+        "time_to_goal_s": 8.450000000000001,
+        "spl": 0.003871838436988173
+      }
+    },
+    "potential field": {
+      "sparse": {
+        "success": 0.896,
+        "collision": 0.0,
+        "timeout": 0.104,
+        "time_to_goal_s": 5.753571428571429,
+        "spl": 0.871937229617423
+      },
+      "medium": {
+        "success": 0.654,
+        "collision": 0.0,
+        "timeout": 0.346,
+        "time_to_goal_s": 6.321712538226301,
+        "spl": 0.6186077205482681
+      },
+      "dense": {
+        "success": 0.212,
+        "collision": 0.0,
+        "timeout": 0.788,
+        "time_to_goal_s": 6.276415094339622,
+        "spl": 0.1983046158930607
+      }
+    },
+    "PPO": {
+      "sparse": {
+        "success": 0.9873333333333333,
+        "success_std": 0.006182412330330475,
+        "collision": 0.004666666666666667,
+        "collision_std": 0.0009428090415820634,
+        "timeout": 0.008,
+        "timeout_std": 0.00565685424949238,
+        "time_to_goal_s": 5.005815349886622,
+        "time_to_goal_s_std": 0.0020831078244405816,
+        "spl": 0.9659765567984472,
+        "spl_std": 0.008091991787368222
+      },
+      "medium": {
+        "success": 0.9566666666666667,
+        "success_std": 0.004988876515698593,
+        "collision": 0.021333333333333333,
+        "collision_std": 0.002494438257849295,
+        "timeout": 0.022000000000000002,
+        "timeout_std": 0.0028284271247461896,
+        "time_to_goal_s": 5.228244264278986,
+        "time_to_goal_s_std": 0.017948312095588448,
+        "spl": 0.9240183040664419,
+        "spl_std": 0.005070754772558882
+      },
+      "dense": {
+        "success": 0.836,
+        "success_std": 0.03440930106817049,
+        "collision": 0.082,
+        "collision_std": 0.011313708498984764,
+        "timeout": 0.082,
+        "timeout_std": 0.04418144406874905,
+        "time_to_goal_s": 5.409645706905981,
+        "time_to_goal_s_std": 0.04143302888502775,
+        "spl": 0.8066775734485546,
+        "spl_std": 0.028105274043208932
+      }
+    }
+  },
+  "ppo_per_seed": [
+    {
+      "sparse": {
+        "success": 0.982,
+        "collision": 0.006,
+        "timeout": 0.012,
+        "time_to_goal_s": 5.008757637474542,
+        "spl": 0.9582940745494202
+      },
+      "medium": {
+        "success": 0.962,
+        "collision": 0.018,
+        "timeout": 0.02,
+        "time_to_goal_s": 5.252390852390853,
+        "spl": 0.9226008541941101
+      },
+      "dense": {
+        "success": 0.876,
+        "collision": 0.098,
+        "timeout": 0.026,
+        "time_to_goal_s": 5.443150684931507,
+        "spl": 0.8358365106994201
+      }
+    },
+    {
+      "sparse": {
+        "success": 0.984,
+        "collision": 0.004,
+        "timeout": 0.012,
+        "time_to_goal_s": 5.0044715447154475,
+        "spl": 0.9624723846261958
+      },
+      "medium": {
+        "success": 0.95,
+        "collision": 0.024,
+        "timeout": 0.026,
+        "time_to_goal_s": 5.222947368421053,
+        "spl": 0.9186391756995367
+      },
+      "dense": {
+        "success": 0.792,
+        "collision": 0.074,
+        "timeout": 0.134,
+        "time_to_goal_s": 5.351262626262627,
+        "spl": 0.7687062915679277
+      }
+    },
+    {
+      "sparse": {
+        "success": 0.996,
+        "collision": 0.004,
+        "timeout": 0.0,
+        "time_to_goal_s": 5.0042168674698795,
+        "spl": 0.9771632112197256
+      },
+      "medium": {
+        "success": 0.958,
+        "collision": 0.022,
+        "timeout": 0.02,
+        "time_to_goal_s": 5.209394572025053,
+        "spl": 0.9308148823056788
+      },
+      "dense": {
+        "success": 0.84,
+        "collision": 0.074,
+        "timeout": 0.086,
+        "time_to_goal_s": 5.43452380952381,
+        "spl": 0.815489918078316
+      }
+    }
+  ]
+}
